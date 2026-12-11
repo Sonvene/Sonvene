@@ -1,9 +1,4 @@
 
-<div align="center">  
-  <img width="49%" height="200px" src="https://github-readme-stats.vercel.app/api?username=Sonvene&show_icons=true&count_private=true&hide_border=true&title_color=b13583&icon_color=b13583&text_color=b13583&bg_color=0d1117" alt="renato de moraes caranante" /> 
-  <img width="49%" height="200px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sonvene&layout=compact&hide_border=true&title_color=b13583&text_color=ff91a4&bg_color=0d1117" />
-</div>
-
 <h1 align="center">Oi, eu sou Renato caranante</h1>
 <h3 align="center">Apaixonado por Ciência e Analise de dados</h3>
 
